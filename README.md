@@ -2,6 +2,10 @@
 
 تطبيق أندرويد حديث وخفيف لتشغيل الفلاش بلغة **Kotlin** وواجهة **Jetpack Compose (Material 3)**.
 
+## تحميل التطبيق مباشرة (APK)
+
+- **الإصدار الأول v1.0.0:** [تحميل FlashlightApp-v1.0.0.apk](https://github.com/saleh4dev/FlashlightApp/raw/main/releases/FlashlightApp-v1.0.0.apk)
+
 ## المميزات
 
 - **تشغيل / إيقاف فوري** باستخدام `CameraManager.setTorchMode` (يدعم Android 6.0+ ولا يتطلب إذن الكاميرا `CAMERA`).
