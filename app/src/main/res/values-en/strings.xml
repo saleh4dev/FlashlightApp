@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Flashlight</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+    <string name="status_strobe">Strobe Active</string>
+    <string name="status_sos">SOS Beacon</string>
+    <string name="status_no_flash">No Flash</string>
+
+    <string name="mode_torch">Torch</string>
+    <string name="mode_strobe">Strobe</string>
+    <string name="mode_sos">SOS</string>
+    <string name="mode_screen">Screen</string>
+
+    <string name="power_on_hint">Tap to turn on</string>
+    <string name="power_off_hint">Tap to turn off</string>
+
+    <string name="brightness_label">Brightness</string>
+    <string name="strobe_speed_label">Strobe Speed</string>
+    <string name="strobe_speed_value">%1$d Hz</string>
+    <string name="sos_description">Sends the international Morse distress signal (··· --- ···)</string>
+
+    <string name="screen_light_hint">Tap Close or Back to exit screen light</string>
+    <string name="screen_color_white">White</string>
+    <string name="screen_color_warm">Warm</string>
+    <string name="screen_color_red">Red</string>
+    <string name="close_screen_light">Close</string>
+
+    <string name="error_no_flash">This device has no rear camera flash. You can use Screen Light mode instead.</string>
+    <string name="error_camera_in_use">Flash is currently in use by another app. Close it and try again.</string>
+    <string name="error_generic">Unable to control the flashlight. Please try again.</string>
+
+    <string name="cd_power_button">Toggle flashlight power</string>
+</resources>

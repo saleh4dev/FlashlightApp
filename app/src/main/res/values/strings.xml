@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">كشاف</string>
+    <string name="status_on">مُضاء</string>
+    <string name="status_off">مُطفأ</string>
+    <string name="status_strobe">وميض نشط</string>
+    <string name="status_sos">إشارة طوارئ SOS</string>
+    <string name="status_no_flash">لا يوجد فلاش</string>
+
+    <string name="mode_torch">عادي</string>
+    <string name="mode_strobe">وميض</string>
+    <string name="mode_sos">SOS</string>
+    <string name="mode_screen">الشاشة</string>
+
+    <string name="power_on_hint">اضغط للتشغيل</string>
+    <string name="power_off_hint">اضغط للإيقاف</string>
+
+    <string name="brightness_label">شدة الإضاءة</string>
+    <string name="strobe_speed_label">سرعة الوميض</string>
+    <string name="strobe_speed_value">%1$d ومضة/ث</string>
+    <string name="sos_description">يرسل إشارة الاستغاثة الدولية بنمط مورس (··· --- ···)</string>
+
+    <string name="screen_light_hint">اضغط مطولاً أو اضغط زر الرجوع لإغلاق مصباح الشاشة</string>
+    <string name="screen_color_white">أبيض</string>
+    <string name="screen_color_warm">دافئ</string>
+    <string name="screen_color_red">أحمر</string>
+    <string name="close_screen_light">إغلاق</string>
+
+    <string name="error_no_flash">هذا الجهاز لا يحتوي على فلاش خلفي. يمكنك استخدام وضع «الشاشة» كمصباح بديل.</string>
+    <string name="error_camera_in_use">الفلاش مستخدم حالياً من تطبيق آخر (مثل الكاميرا). أغلقه ثم حاول مجدداً.</string>
+    <string name="error_generic">تعذر التحكم في الفلاش. حاول مرة أخرى.</string>
+
+    <string name="cd_power_button">زر تشغيل وإيقاف الفلاش</string>
+</resources>

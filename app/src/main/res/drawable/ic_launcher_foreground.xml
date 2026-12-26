@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Light beam -->
+    <path
+        android:fillColor="#55FFE082"
+        android:pathData="M42,35 L33,20 L75,20 L66,35 Z" />
+    <!-- Flashlight head -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M40,35 L68,35 L63,49 L45,49 Z" />
+    <!-- Flashlight handle -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M45,51 L63,51 L63,80 C63,82.2 61.2,84 59,84 L49,84 C46.8,84 45,82.2 45,80 Z" />
+    <!-- Power switch dot -->
+    <path
+        android:fillColor="#121620"
+        android:pathData="M54,60m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>
